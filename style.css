@@ -1,0 +1,98 @@
+/* Estilo para a página */
+
+body {
+  background-color: #f0f0f0; /* cor de fundo cinza claro */
+  font-family: Arial, sans-serif;
+}
+#home{
+  background-color: grey;  /* fundo cinza claro */
+  padding: 20px;
+  border-radius: 10px;        /* cantos arredondados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* leve sombra */
+
+}
+#Lollatabo-tur-apresentacao{
+  background-color: grey;  /* fundo cinza claro */
+  padding: 20px;
+  border-radius: 10px;        /* cantos arredondados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* leve sombra */
+
+}
+#Conselhos{
+  background-color:rgb(151, 148, 148);  /* fundo cinza claro */
+  padding: 20px;
+  border-radius: 10px;        /* cantos arredondados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* leve sombra */
+
+}
+#MinhaViagem{
+  background-color:rgb(151, 148, 148);  /* fundo cinza claro */
+  padding: 20px;
+  border-radius: 10px;        /* cantos arredondados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* leve sombra */
+
+}
+
+#pacotes_ag_destinos{
+  background-color: rgb(151, 148, 148);  /* fundo cinza claro */
+  padding: 20px;
+  border-radius: 10px;        /* cantos arredondados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* leve sombra */
+
+}
+
+#NosEncontre{
+  background-color: grey;  /* fundo cinza claro */
+  padding: 20px;
+  border-radius: 10px;        /* cantos arredondados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* leve sombra */
+}
+
+footer{
+  background-color: grey;  /* fundo cinza claro */
+  padding: 20px;
+  border-radius: 10px;        /* cantos arredondados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* leve sombra */
+  text-align: center;
+}
+#returna_Home{
+  color: blueviolet;
+  font-size: 30px;
+}
+
+
+#titulo-ag{
+  color: blueviolet;
+  font-size: 30px;
+}
+
+#descricao-ag{
+  color: rgb(12, 1, 22);
+  font-size: 20px;
+}
+
+#lema-ag {
+  color: rgb(12, 1, 22);
+  font-size: 25px;
+  font-style: italic;
+  text-align: center;
+}
+
+#navegacao-ag{
+  color: rgb(12, 1, 22);
+  font-size: 15px;
+}
+
+#convite-ag{
+  color: rgb(237, 237, 237);
+  font-size: 50px;
+}
+
+#msg_itens{
+   color: blueviolet;
+  font-size: 30px;
+}
+#pacote-itens{
+  color: rgb(32, 68, 84);
+
+}
